@@ -34,15 +34,6 @@ In the Arduino IDE:
 
 The sketch is a new starter implementation based on the visible hardware, not the original first-year code. The exact sensor model, battery voltage, and original pin connections were not available in the photos. It has not been tested on the physical robot.
 
-## Photos
-
-### Annotated front view
-
-![Annotated view showing the robot components](images/robot-annotated.jpeg)
-
-### Side view
-
-![Side view of the four-wheel robot](images/robot-side-view.jpeg)
 
 ## Team and sharing
 
